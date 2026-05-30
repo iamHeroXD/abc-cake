@@ -1,0 +1,22 @@
+[
+  {
+    "categoryId": "Signature",
+    "name": "Signature & Bestsellers",
+    "image": "/assets/img/top-categories-img1.jpg"
+  },
+  {
+    "categoryId": "Chocolate",
+    "name": "Chocolate Lovers",
+    "image": "/assets/img/top-categories-img2.jpg"
+  },
+  {
+    "categoryId": "Scotch",
+    "name": "Scotch Flavours",
+    "image": "/assets/img/top-categories-img3.jpg"
+  },
+  {
+    "categoryId": "Premium",
+    "name": "Unique & Premium",
+    "image": "/assets/img/top-categories-img4.jpg"
+  }
+]

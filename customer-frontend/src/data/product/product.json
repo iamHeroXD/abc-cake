@@ -1,0 +1,622 @@
+[
+  {
+    "name": "Triple Chocolate Cake",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "1",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_11.jpg",
+    "category": "Signature",
+    "filterItems": ["Signature", "cakes"],
+    "isStocked": true,
+    "productNumber": "1",
+    "imageGallery": [
+      "/assets/img/products/product_11.jpg"
+    ],
+    "colors": ["#4B2C20"],
+    "content": "Indulge in the ultimate chocolate experience with our Triple Chocolate Cake, featuring layers of dark, milk, and white chocolate.",
+    "description": "Our Signature Triple Chocolate Cake is a masterpiece of cocoa. Each layer is carefully crafted to provide a different texture and intensity of chocolate, making it a favorite for true connoisseurs.",
+    "reviews": []
+  },
+  {
+    "name": "Premium Pista Cake",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "2",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_21.jpg",
+    "category": "Signature",
+    "filterItems": ["Signature", "cakes"],
+    "isStocked": true,
+    "productNumber": "2",
+    "imageGallery": [
+      "/assets/img/products/product_21.jpg"
+    ],
+    "colors": ["#93C572"],
+    "content": "A luxurious cake infused with the rich, nutty flavor of premium pistachios and smooth cream.",
+    "description": "Experience the regal taste of our Premium Pista Cake. Made with real pistachio paste and garnished with crushed nuts, this cake offers a unique and sophisticated flavor profile.",
+    "reviews": []
+  },
+  {
+    "name": "Fresh Tender Coconut Cake",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "3",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_31.jpg",
+    "category": "Signature",
+    "filterItems": ["Signature", "cakes"],
+    "isStocked": true,
+    "productNumber": "3",
+    "imageGallery": [
+      "/assets/img/products/product_31.jpg"
+    ],
+    "colors": ["#FFFFFF"],
+    "content": "Tropical bliss in every bite. Made with fresh tender coconut meat and coconut water cream.",
+    "description": "Light, airy, and incredibly refreshing. Our Fresh Tender Coconut Cake uses real coconut to deliver a natural sweetness that is perfectly balanced by our signature whipped cream.",
+    "reviews": []
+  },
+  {
+    "name": "Chocolate Delight Cake",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "4",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_41.jpg",
+    "category": "Signature",
+    "filterItems": ["Signature", "cakes"],
+    "isStocked": true,
+    "productNumber": "4",
+    "imageGallery": [
+      "/assets/img/products/product_41.jpg"
+    ],
+    "colors": ["#3D2B1F"],
+    "content": "A delightful chocolate cake that brings joy to every celebration with its classic taste.",
+    "description": "The Chocolate Delight is our go-to for any occasion. It features a moist sponge and a rich ganache that satisfies every chocolate craving without being overwhelming.",
+    "reviews": []
+  },
+  {
+    "name": "Dark Vancho Cake",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "5",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_51.jpg",
+    "category": "Signature",
+    "filterItems": ["Signature", "cakes"],
+    "isStocked": true,
+    "productNumber": "5",
+    "imageGallery": [
+      "/assets/img/products/product_51.jpg"
+    ],
+    "colors": ["#1A1110"],
+    "content": "A striking combination of dark chocolate and vanilla, creating a perfect harmony of flavors.",
+    "description": "The Dark Vancho is a visual and culinary treat. Dark chocolate shavings and vanilla cream are layered together to create a sophisticated twist on the classic Vancho flavor.",
+    "reviews": []
+  },
+  {
+    "name": "Classic Vancho Cake",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "6",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_61.jpg",
+    "category": "Signature",
+    "filterItems": ["Signature", "cakes"],
+    "isStocked": true,
+    "productNumber": "6",
+    "imageGallery": [
+      "/assets/img/products/product_61.jpg"
+    ],
+    "colors": ["#F3E5AB"],
+    "content": "The timeless favorite combining the best of vanilla and chocolate in one elegant cake.",
+    "description": "Our Classic Vancho remains a bestseller for a reason. Its perfectly balanced layers of vanilla and chocolate cream make it a crowd-pleaser for all ages.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Almond",
+    "oldPrice": "1100",
+    "price": "899",
+    "id": "7",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_71.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "7",
+    "imageGallery": [
+      "/assets/img/products/product_71.jpg"
+    ],
+    "colors": ["#5C4033"],
+    "content": "Crunchy roasted almonds meets rich chocolate ganache in this exquisite creation.",
+    "description": "Every bite of our Choco Almond cake provides a satisfying crunch. We use only the finest roasted almonds to complement our signature dark chocolate sponge.",
+    "reviews": []
+  },
+  {
+    "name": "Choco KitKat",
+    "oldPrice": "1100",
+    "price": "899",
+    "id": "8",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_81.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "8",
+    "imageGallery": [
+      "/assets/img/products/product_81.jpg"
+    ],
+    "colors": ["#FF0000"],
+    "content": "Have a break with our Choco KitKat cake, surrounded by KitKat bars and topped with chocolate gems.",
+    "description": "Perfect for celebrations, this cake is a KitKat lover's dream. It's not just a cake; it's a chocolate experience surrounded by the iconic wafer bars.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Oreo",
+    "oldPrice": "1100",
+    "price": "899",
+    "id": "9",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_91.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "9",
+    "imageGallery": [
+      "/assets/img/products/product_91.jpg"
+    ],
+    "colors": ["#000000"],
+    "content": "Cookies and cream at its best. A chocolate cake layered with crushed Oreo cookies.",
+    "description": "Our Choco Oreo cake features a deep cocoa sponge and a creamy filling packed with Oreo bits, finished with whole Oreos on top.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Vanilla",
+    "oldPrice": "1000",
+    "price": "849",
+    "id": "10",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_01.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "10",
+    "imageGallery": [
+      "/assets/img/products/product_01.jpg"
+    ],
+    "colors": ["#EAD8C0"],
+    "content": "The perfect marriage of rich chocolate and smooth vanilla cream.",
+    "description": "Can't decide between chocolate and vanilla? This cake offers the best of both worlds with alternating layers of moist sponge and delicate frosting.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Forest",
+    "oldPrice": "1100",
+    "price": "899",
+    "id": "11",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_101.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "11",
+    "imageGallery": [
+      "/assets/img/products/product_101.jpg"
+    ],
+    "colors": ["#2F1B12"],
+    "content": "A dense chocolate cake inspired by the depths of the forest, rich and mysterious.",
+    "description": "Our Choco Forest is an intense chocolate experience, featuring multiple textures of chocolate from moist sponge to silky mousse.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Booster",
+    "oldPrice": "1100",
+    "price": "899",
+    "id": "12",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_111.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "12",
+    "imageGallery": [
+      "/assets/img/products/product_111.jpg"
+    ],
+    "colors": ["#3B2712"],
+    "content": "Boost your mood with this extra-chocolaty cake loaded with chocolate chunks.",
+    "description": "The Choco Booster is designed for the ultimate chocolate fix. It's packed with various forms of chocolate to ensure a high-energy flavor profile.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Bon Bon",
+    "oldPrice": "1200",
+    "price": "949",
+    "id": "13",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_121.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "13",
+    "imageGallery": [
+      "/assets/img/products/product_121.jpg"
+    ],
+    "colors": ["#4E3629"],
+    "content": "Elegant chocolate cake inspired by fine bon-bon candies.",
+    "description": "Each slice of Choco Bon Bon feels like a gourmet treat. With a smooth glaze and hidden chocolate surprises, it's truly premium.",
+    "reviews": []
+  },
+  {
+    "name": "Milky Bon Bon",
+    "oldPrice": "1200",
+    "price": "949",
+    "id": "14",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_131.jpg",
+    "category": "Chocolate Lovers",
+    "filterItems": ["Chocolate", "cakes"],
+    "isStocked": true,
+    "productNumber": "14",
+    "imageGallery": [
+      "/assets/img/products/product_131.jpg"
+    ],
+    "colors": ["#FFFDD0"],
+    "content": "A creamy, milky version of our popular Bon Bon cake, perfect for white chocolate lovers.",
+    "description": "Milky Bon Bon focuses on the smooth and creamy side of chocolate. Using premium milk chocolate and white chocolate, it's a gentle yet rich delight.",
+    "reviews": []
+  },
+  {
+    "name": "Butter Scotch",
+    "oldPrice": "999",
+    "price": "799",
+    "id": "15",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_141.jpg",
+    "category": "Scotch",
+    "filterItems": ["Scotch", "cakes"],
+    "isStocked": true,
+    "productNumber": "15",
+    "imageGallery": [
+      "/assets/img/products/product_141.jpg"
+    ],
+    "colors": ["#E3A857"],
+    "content": "Classic butterscotch cake with crunchy praline and smooth caramel cream.",
+    "description": "Our Butter Scotch cake is a nostalgia-filled treat. The crunch of the home-made praline combined with the caramel-infused cream is simply irresistible.",
+    "reviews": []
+  },
+  {
+    "name": "Choco Scotch",
+    "oldPrice": "1050",
+    "price": "849",
+    "id": "16",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_11.jpg",
+    "category": "Scotch",
+    "filterItems": ["Scotch", "cakes", "Chocolate"],
+    "isStocked": true,
+    "productNumber": "16",
+    "imageGallery": [
+      "/assets/img/products/product_11.jpg"
+    ],
+    "colors": ["#8B4513"],
+    "content": "A fusion of rich chocolate and classic butterscotch flavors.",
+    "description": "Choco Scotch brings together two of the most loved flavors. Chocolate sponge layered with butterscotch cream and crunchy bits.",
+    "reviews": []
+  },
+  {
+    "name": "Ferro Scotch",
+    "oldPrice": "1150",
+    "price": "899",
+    "id": "17",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_21.jpg",
+    "category": "Scotch",
+    "filterItems": ["Scotch", "cakes"],
+    "isStocked": true,
+    "productNumber": "17",
+    "imageGallery": [
+      "/assets/img/products/product_21.jpg"
+    ],
+    "colors": ["#D4AF37"],
+    "content": "A premium scotch cake inspired by fine hazelnut chocolates.",
+    "description": "Ferro Scotch is the height of luxury. Hazelnut, chocolate, and butterscotch come together in a sophisticated blend of flavors and textures.",
+    "reviews": []
+  },
+  {
+    "name": "Chilli Guava Cake",
+    "oldPrice": "1200",
+    "price": "949",
+    "id": "18",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_31.jpg",
+    "category": "Unique & Premium",
+    "filterItems": ["Premium", "cakes"],
+    "isStocked": true,
+    "productNumber": "18",
+    "imageGallery": [
+      "/assets/img/products/product_31.jpg"
+    ],
+    "colors": ["#DE7C7C"],
+    "content": "An adventurous flavor combining sweet guava with a subtle hint of spicy chilli.",
+    "description": "For those who love to experiment, our Chilli Guava Cake is a must-try. The sweetness of guava is perfectly complemented by a spicy kick, mimicking the popular street snack.",
+    "reviews": []
+  },
+  {
+    "name": "Falooda Cake",
+    "oldPrice": "1200",
+    "price": "949",
+    "id": "19",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_41.jpg",
+    "category": "Unique & Premium",
+    "filterItems": ["Premium", "cakes"],
+    "isStocked": true,
+    "productNumber": "19",
+    "imageGallery": [
+      "/assets/img/products/product_41.jpg"
+    ],
+    "colors": ["#FFC0CB"],
+    "content": "Your favorite dessert in cake form, featuring rose, vermicelli, and basil seed flavors.",
+    "description": "The Falooda Cake is a tribute to the classic Indian dessert. Infused with rose syrup and featuring traditional falooda elements, it's a celebration in every slice.",
+    "reviews": []
+  },
+  {
+    "name": "Crunchy Praline Cake",
+    "oldPrice": "1150",
+    "price": "899",
+    "id": "20",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_51.jpg",
+    "category": "Unique & Premium",
+    "filterItems": ["Premium", "cakes"],
+    "isStocked": true,
+    "productNumber": "20",
+    "imageGallery": [
+      "/assets/img/products/product_51.jpg"
+    ],
+    "colors": ["#CD7F32"],
+    "content": "Rich cream cake loaded with home-made crunchy nut praline.",
+    "description": "Crunchy Praline Cake offers a delightful texture contrast. The smooth cream and soft sponge are elevated by the intense crunch of caramelized nuts.",
+    "reviews": []
+  },
+  {
+    "name": "Milky Dates",
+    "oldPrice": "1250",
+    "price": "999",
+    "id": "21",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_61.jpg",
+    "category": "Unique & Premium",
+    "filterItems": ["Premium", "cakes"],
+    "isStocked": true,
+    "productNumber": "21",
+    "imageGallery": [
+      "/assets/img/products/product_61.jpg"
+    ],
+    "colors": ["#483C32"],
+    "content": "A healthy and rich cake made with premium dates and fresh milk cream.",
+    "description": "Milky Dates is both nutritious and delicious. We use high-quality dates to provide a natural sweetness and a moist texture that is unique to this cake.",
+    "reviews": []
+  },
+  {
+    "name": "Milky Almond",
+    "oldPrice": "1200",
+    "price": "949",
+    "id": "22",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_71.jpg",
+    "category": "Unique & Premium",
+    "filterItems": ["Premium", "cakes"],
+    "isStocked": true,
+    "productNumber": "22",
+    "imageGallery": [
+      "/assets/img/products/product_71.jpg"
+    ],
+    "colors": ["#F5F5DC"],
+    "content": "Smooth milk-based cake garnished with premium sliced almonds.",
+    "description": "The Milky Almond cake is a subtle and elegant choice. It focuses on the pure flavors of fresh milk and the delicate aroma of almonds.",
+    "reviews": []
+  },
+  {
+    "name": "Fresh Fruit Cake",
+    "oldPrice": "1100",
+    "price": "899",
+    "id": "23",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_81.jpg",
+    "category": "Unique & Premium",
+    "filterItems": ["Premium", "cakes"],
+    "isStocked": true,
+    "productNumber": "23",
+    "imageGallery": [
+      "/assets/img/products/product_81.jpg"
+    ],
+    "colors": ["#FFFF00"],
+    "content": "Seasonal fresh fruits layered on a vanilla sponge with light whipped cream.",
+    "description": "Celebrate with the goodness of nature. Our Fresh Fruit Cake is topped with a variety of seasonal fruits, making it as colorful as it is delicious.",
+    "reviews": []
+  },
+  {
+    "name": "Black Forest",
+    "oldPrice": "799",
+    "price": "599",
+    "id": "24",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_91.jpg",
+    "category": "Classic",
+    "filterItems": ["Classic", "cakes"],
+    "isStocked": true,
+    "productNumber": "24",
+    "imageGallery": [
+      "/assets/img/products/product_91.jpg"
+    ],
+    "colors": ["#000000"],
+    "content": "The all-time classic Black Forest cake with cherries and chocolate shavings.",
+    "description": "Our Black Forest cake stays true to the tradition. Moist chocolate sponge, fresh whipped cream, and tangy cherries make it an evergreen favorite.",
+    "reviews": []
+  },
+  {
+    "name": "White Forest",
+    "oldPrice": "799",
+    "price": "599",
+    "id": "25",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_01.jpg",
+    "category": "Classic",
+    "filterItems": ["Classic", "cakes"],
+    "isStocked": true,
+    "productNumber": "25",
+    "imageGallery": [
+      "/assets/img/products/product_01.jpg"
+    ],
+    "colors": ["#FFFFFF"],
+    "content": "A snowy delight featuring vanilla sponge and white chocolate shavings.",
+    "description": "The White Forest is a light and elegant alternative to the traditional Black Forest. It uses white chocolate to create a delicate and sweet flavor profile.",
+    "reviews": []
+  },
+  {
+    "name": "Vanilla",
+    "oldPrice": "699",
+    "price": "499",
+    "id": "26",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_101.jpg",
+    "category": "Classic",
+    "filterItems": ["Classic", "cakes"],
+    "isStocked": true,
+    "productNumber": "26",
+    "imageGallery": [
+      "/assets/img/products/product_101.jpg"
+    ],
+    "colors": ["#F3E5AB"],
+    "content": "Simple, elegant, and timeless vanilla cake for every occasion.",
+    "description": "Our Vanilla cake is anything but ordinary. We use high-quality vanilla extract to ensure a rich and aromatic experience in every bite.",
+    "reviews": []
+  },
+  {
+    "name": "Breads",
+    "oldPrice": "70",
+    "price": "50",
+    "id": "27",
+    "isSale": false,
+    "isNew": false,
+    "image": "/assets/img/products/product_111.jpg",
+    "category": "Bakery",
+    "filterItems": ["Bakery"],
+    "isStocked": true,
+    "productNumber": "27",
+    "imageGallery": [
+      "/assets/img/products/product_111.jpg"
+    ],
+    "colors": ["#C2B280"],
+    "content": "Freshly baked artisan breads, from whole wheat to classic white.",
+    "description": "Our bakery produces fresh bread daily. Whether you need a loaf for sandwiches or a crusty baguette, we have the perfect bread for you.",
+    "reviews": []
+  },
+  {
+    "name": "Cookies",
+    "oldPrice": "200",
+    "price": "150",
+    "id": "28",
+    "isSale": true,
+    "isNew": true,
+    "image": "/assets/img/products/product_121.jpg",
+    "category": "Bakery",
+    "filterItems": ["Bakery"],
+    "isStocked": true,
+    "productNumber": "28",
+    "imageGallery": [
+      "/assets/img/products/product_121.jpg"
+    ],
+    "colors": ["#7B3F00"],
+    "content": "Assorted home-made cookies, perfect for tea-time.",
+    "description": "Our cookies are baked with love and the finest ingredients. From chocolate chip to butter cookies, there's something for everyone.",
+    "reviews": []
+  },
+  {
+    "name": "Tarts",
+    "oldPrice": "250",
+    "price": "200",
+    "id": "29",
+    "isSale": false,
+    "isNew": true,
+    "image": "/assets/img/products/product_131.jpg",
+    "category": "Bakery",
+    "filterItems": ["Bakery"],
+    "isStocked": true,
+    "productNumber": "29",
+    "imageGallery": [
+      "/assets/img/products/product_131.jpg"
+    ],
+    "colors": ["#E1C16E"],
+    "content": "Delicate pastry shells filled with various sweet and savory fillings.",
+    "description": "Our tarts feature a crisp, buttery crust and a variety of fillings including fruit, chocolate, and lemon curd.",
+    "reviews": []
+  },
+  {
+    "name": "Pastries",
+    "oldPrice": "150",
+    "price": "100",
+    "id": "30",
+    "isSale": true,
+    "isNew": false,
+    "image": "/assets/img/products/product_141.jpg",
+    "category": "Bakery",
+    "filterItems": ["Bakery"],
+    "isStocked": true,
+    "productNumber": "30",
+    "imageGallery": [
+      "/assets/img/products/product_141.jpg"
+    ],
+    "colors": ["#DEB887"],
+    "content": "A selection of fine French and local pastries.",
+    "description": "Indulge in our range of pastries, from flaky croissants to creamy eclairs, all made fresh by our expert pastry chefs.",
+    "reviews": []
+  },
+  {
+    "name": "Coffee",
+    "oldPrice": "150",
+    "price": "120",
+    "id": "31",
+    "isSale": false,
+    "isNew": true,
+    "image": "/assets/img/products/product_11.jpg",
+    "category": "Bakery",
+    "filterItems": ["Bakery"],
+    "isStocked": true,
+    "productNumber": "31",
+    "imageGallery": [
+      "/assets/img/products/product_11.jpg"
+    ],
+    "colors": ["#4B3621"],
+    "content": "Freshly brewed premium coffee to accompany your favorite treats.",
+    "description": "We serve a variety of coffee blends, from strong espressos to creamy lattes, made with beans roasted to perfection.",
+    "reviews": []
+  }
+]

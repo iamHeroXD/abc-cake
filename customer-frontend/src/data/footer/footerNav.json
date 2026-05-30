@@ -1,0 +1,89 @@
+[
+  {
+    "title": "About",
+    "navLinks": [
+      {
+        "name": "About us",
+        "path": "/about"
+      },
+      {
+        "name": "Categories",
+        "path": "/shop"
+      },
+      {
+        "name": "Order Cake",
+        "path": "/shop"
+      },
+      {
+        "name": "Blog",
+        "path": "/blog"
+      },
+      {
+        "name": "FAQ",
+        "path": "/faq"
+      },
+      {
+        "name": "Contacts",
+        "path": "/contact"
+      }
+    ]
+  },
+  {
+    "title": "Categories",
+    "navLinks": [
+      {
+        "name": "Signature Cakes",
+        "path": "/shop"
+      },
+      {
+        "name": "Chocolate Lovers",
+        "path": "/shop"
+      },
+      {
+        "name": "Scotch Flavours",
+        "path": "/shop"
+      },
+      {
+        "name": "Unique & Premium",
+        "path": "/shop"
+      },
+      {
+        "name": "Daily Bakes",
+        "path": "/shop"
+      },
+      {
+        "name": "Custom Orders",
+        "path": "/customisecake"
+      }
+    ]
+  },
+  {
+    "title": "Useful links",
+    "navLinks": [
+      {
+        "name": "Careers",
+        "path": "/about"
+      },
+      {
+        "name": "Privacy policy",
+        "path": "/faq"
+      },
+      {
+        "name": "Terms of use",
+        "path": "/about"
+      },
+      {
+        "name": "Support",
+        "path": "/blog"
+      },
+      {
+        "name": "Shipping details",
+        "path": "/about"
+      },
+      {
+        "name": "Information",
+        "path": "/about"
+      }
+    ]
+  }
+]

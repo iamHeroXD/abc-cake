@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Local Customer",
+    "image": "/assets/img/comment-author2.png",
+    "id": 1,
+    "body": "Taste & Quality: Moist, flavorful, and visually appealing. They use fresh, top-notch ingredients."
+  },
+  {
+    "name": "Regular Visitor",
+    "image": "/assets/img/comment-author2.png",
+    "id": 2,
+    "body": "The Vibe: Comfortable seating, light background music, and a very child-friendly atmosphere. A peaceful spot to hang out."
+  },
+  {
+    "name": "Happy Client",
+    "image": "/assets/img/comment-author2.png",
+    "id": 3,
+    "body": "Staff: The team is polite, welcoming, and willing to give flavor recommendations. Quick, on-time delivery!"
+  }
+]
